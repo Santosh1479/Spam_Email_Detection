@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>MailGuard</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <main class="wrap">
+    <section class="left">
+      <h1>MailGuard</h1>
+      <p class="lead">Paste an email or text and check if it's spam.</p>
+      <textarea id="inputText" placeholder="Paste email content here"></textarea>
+      <div class="row">
+        <button id="check">Analyze</button>
+        <div id="badge" class="badge">Awaiting</div>
+      </div>
+      <div id="resultBox" class="resultBox hidden">
+        <div id="label" class="label"></div>
+        <div id="prob" class="prob"></div>
+      </div>
+    </section>
+    <aside class="right">
+      <div class="card">
+        <h3>Hints</h3>
+        <ul>
+          <li>Short texts may be less reliable.</li>
+          <li>Try promotional or transactional samples.</li>
+        </ul>
+      </div>
+      <div class="card small">
+        <h4>Model</h4>
+        <p>Naive Bayes · CountVectorizer</p>
+      </div>
+    </aside>
+  </main>
+  <script src="/static/script.js"></script>
+</body>
+</html>
